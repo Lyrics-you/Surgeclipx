@@ -1,7 +1,11 @@
 # NAME: ChatAI
 # AUTHOR: Lyrics-you
 # RAW: https://raw.githubusercontent.com/Lyrics-you/Surgeclipx/main/RuleClip/ChatAI.list
-# UPDATED: 2026-09-20   
+# UPDATED: 2026-12-06
+
+# > google ai
+DOMAIN-SUFFIX, aicode.googleapis.com
+DOMAIN-KEYWORD, daily-cloudcode-pa.googleapis.com
 
 # > openai chatGPT
 DOMAIN-SUFFIX, openai.com
