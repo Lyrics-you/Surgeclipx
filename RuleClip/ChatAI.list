@@ -6,6 +6,7 @@
 # > google ai
 DOMAIN-SUFFIX, aicode.googleapis.com
 DOMAIN-KEYWORD, daily-cloudcode-pa.googleapis.com
+DOMAIN-SUFFIX, accounts.youtube.com
 
 # > openai chatGPT
 DOMAIN-SUFFIX, openai.com
