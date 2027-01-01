@@ -1,0 +1,15 @@
+# NAME: Cloudflare
+# AUTHOR: Lyrics-you
+# RAW: https://raw.githubusercontent.com/Lyrics-you/Surgeclipx/main/RuleClip/Cloudflare.list
+# UPDATED: 2027-01-01
+
+# Cloudflare 自有服务（补充 blackmatrix7 未收录的域名）
+DOMAIN-SUFFIX,cloudflarestorage.com
+DOMAIN-SUFFIX,r2.dev
+DOMAIN-SUFFIX,pages.dev
+DOMAIN-SUFFIX,workers.dev
+
+# 套 Cloudflare CDN 的常用应用/更新域名（避免走 GCP-US 或高倍率节点）
+DOMAIN-SUFFIX,alma.now
+DOMAIN-SUFFIX,usemagpie.ai
+DOMAIN-SUFFIX,stencil.so

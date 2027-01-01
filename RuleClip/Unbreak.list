@@ -1,7 +1,7 @@
 # NAME: Direct
 # AUTHOR: Lyrics-you
 # RAW: https://raw.githubusercontent.com/Lyrics-you/Surgeclipx/main/RuleClip/Unbreak.list
-# UPDATED: 2025-08-12
+# UPDATED: 2027-01-01
 
 # 自己
 DOMAIN-SUFFIX,truehappy.fun
@@ -16,3 +16,9 @@ DOMAIN-KEYWORD,maimai
 # 抖音
 DOMAIN-SUFFIX,video-cn.snssdk.com
 DOMAIN-KEYWORD,video-cn
+
+# 腾讯会议（前置直连，避免音视频 UDP 443 被误拦）
+DOMAIN-SUFFIX,meeting.tencent.com
+DOMAIN-SUFFIX,wemeet.tencent.com
+DOMAIN-SUFFIX,meeting.qq.com
+DOMAIN-SUFFIX,voovmeeting.com
