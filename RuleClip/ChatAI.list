@@ -1,7 +1,7 @@
 # NAME: ChatAI
 # AUTHOR: Lyrics-you
 # RAW: https://raw.githubusercontent.com/Lyrics-you/Surgeclipx/main/RuleClip/ChatAI.list
-# UPDATED: 2026-12-06
+# UPDATED: 2027-01-01
 
 # > google ai
 DOMAIN-SUFFIX, aicode.googleapis.com
@@ -30,3 +30,6 @@ DOMAIN-SUFFIX, www.codebuddy.ai
 DOMAIN-KEYWORD, codebuddy
 DOMAIN-SUFFIX, www.workbuddy.ai
 DOMAIN-KEYWORD, workbuddy
+
+# > muse (Meta AI)
+DOMAIN-SUFFIX, muse.ai
